@@ -12,8 +12,8 @@ stable version: https://www.clam.ml/bbslist
 
 ## 大學相關站台
 
-| 可連線？ | 站名 | 位址 | 備註 |
-| - | - | - | - |
+| 可連線？ | 站名 | 位址 | 加密連線? | BBS 版本 | 備註 |
+| - | - | - | - | - | - |
 |  :white_check_mark: | 銘傳大學築夢別境 | [telnet://bbs.mcu.edu.tw](telnet://bbs.mcu.edu.tw) |
 |  :white_check_mark: | 東華 東方小城 | [telnet://bbs.ndhu.edu.tw](telnet://bbs.ndhu.edu.tw) |
 |  :white_check_mark: | 東吳機研站 | [telnet://scumotor.com.tw](telnet://scumotor.com.tw) 
@@ -22,22 +22,22 @@ stable version: https://www.clam.ml/bbslist
 |  :white_check_mark: | 淡江資管 渡船頭之戀 | [telnet://bbs.im.tku.edu.tw](telnet://bbs.im.tku.edu.tw) |
 |  :white_check_mark: | 淡江蛋捲新系統測試站 | [telnet://loyal.ee.tku.edu.tw](telnet://loyal.ee.tku.edu.tw) |
 |  :white_check_mark: | 淡江資管 星星之戀 | [telnet://starlove.im.tku.edu.tw](telnet://starlove.im.tku.edu.tw) |
-|  :white_check_mark: | 台大批踢踢   |   [telnet://ptt.cc](telnet://ptt.cc) <br>  [ip](telnet://140.112.172.11) / [ip~1~](telnet://140.112.172.1) / [ip~2~](telnet://140.112.172.2) / [ip~3~](telnet://140.112.172.3) /  [ip~4~](telnet://140.112.172.4) / [ip~5~](telnet://140.112.172.5)  | guest無法登入 |
-|  :white_check_mark: | 批踢踢兔  | [telnet://ptt2.cc](telnet://ptt2.cc) | guest無法登入 |
+|  :white_check_mark: | 台大批踢踢   |   [telnet://ptt.cc](telnet://ptt.cc) <br>  [ip](telnet://140.112.172.11) / [ip~1~](telnet://140.112.172.1) / [ip~2~](telnet://140.112.172.2) / [ip~3~](telnet://140.112.172.3) /  [ip~4~](telnet://140.112.172.4) / [ip~5~](telnet://140.112.172.5)  | yes | PttBBS |guest無法登入 | 
+|  :white_check_mark: | 批踢踢兔  | [telnet://ptt2.cc](telnet://ptt2.cc) | | |guest無法登入 |
 |  :white_check_mark: | 批踢踢參 | [telnet://ptt3.cc](telnet://ptt3.cc) |
-|  :white_check_mark: | 台大未來最舊 | [telnet://ofo.tw](telnet://ofo.tw) | 不開放guest |
-|  :white_check_mark: | 台大  不良牛 | [telnet://bbs.badcow.com.tw](telnet://bbs.badcow.com.tw) | 因仍有 DNS 反查, 部份BBS瀏覽器不支援 |
+|  :white_check_mark: | 台大未來最舊 | [telnet://ofo.tw](telnet://ofo.tw) | | | 不開放guest |
+|  :white_check_mark: | 台大  不良牛 | [telnet://bbs.badcow.com.tw](telnet://bbs.badcow.com.tw) | | | 因仍有 DNS 反查, 部份BBS瀏覽器不支援 |
 |  :white_check_mark: | 台大物理 冷月流蘇 | [telnet://bbs.phys.ntu.edu.tw](telnet://bbs.phys.ntu.edu.tw) |
 |  :white_check_mark: | 台大資管 鳴蟬小站（墮落天堂） | [telnet://bbs.im.ntu.edu.tw](telnet://bbs.im.ntu.edu.tw) |
-|  :x: | 台北醫學大學 杏林綠意 | telnet://bbs.tmu.edu.tw | 另外有很多班板在未來最舊小站 |
+|  :x: | 台北醫學大學 杏林綠意 | telnet://bbs.tmu.edu.tw | | | 另外有很多班板在未來最舊小站 |
 |  :white_check_mark: | 臺北大學北極星II |   [telnet://bbs.ntpu.edu.tw](telnet://bbs.ntpu.edu.tw) |
 |  :x: | 臺北市立大學 七號出口 |   [telnet://bbs.utaipei.edu.tw](telnet://bbs.utaipei.edu.tw) |
 | :x: | 台中教育大學 柳岸咖啡館~~ | telnet://bbs.ntcu.edu.tw | **2017/1/5測試：down** |
 | :white_check_mark: | 高雄大學 原野星辰 | [telnet://bbs.nuk.edu.tw](telnet://bbs.nuk.edu.tw) |
 | :x: | 海洋大學 | telnet://bbs.ntou.edu.tw |
 | :x: | 海洋電機 忘晴海 | telnet://bbs.ee.ntou.edu.tw |
-| :x: | 交通大學 次世代 | telnet://bs2.to | [已關站](https://www.ptt.cc/bbs/NCTU_TALK/M.1461738017.A.8BA.html) |
-| :white_check_mark: | 次世代．佚 | [telnet://bs2.io ](telnet://bs2.io) | [另外發起](https://www.ptt.cc/bbs/NCTU_TALK/M.1469423697.A.2AE.html)之相關延續站台 |
+| :x: | 交通大學 次世代 | telnet://bs2.to | | | [已關站](https://www.ptt.cc/bbs/NCTU_TALK/M.1461738017.A.8BA.html) |
+| :white_check_mark: | 次世代．佚 | [telnet://bs2.io ](telnet://bs2.io) | | | [另外發起](https://www.ptt.cc/bbs/NCTU_TALK/M.1469423697.A.2AE.html)之相關延續站台 |
 | :x:  | 交大淒美燈塔  |  telnet://43.224.33.158 |
 | :white_check_mark:  | 交大機械工程  |  [telnet://bbs.me.nctu.edu.tw](telnet://bbs.me.nctu.edu.tw) |
 | :white_check_mark:  | 暨大電機 漂浮電子 | [telnet://bbs.ee.ncnu.edu.tw](telnet://bbs.ee.ncnu.edu.tw)
@@ -68,9 +68,9 @@ stable version: https://www.clam.ml/bbslist
 | :white_check_mark: | 師大人民公社 | [telnet://cvic.org](telnet://cvic.org) |
 | :white_check_mark: | 師大歷史 原史空間 | [telnet://bbs.his.ntnu.edu.tw](telnet://bbs.his.ntnu.edu.tw) |
 | :white_check_mark: | 慈濟大學 蔚藍海岸  | [telnet://114.35.225.208](telnet://114.35.225.208) |
-| :white_check_mark: | 陽明 神農坡 | [telnet://bbs.ym.edu.tw](telnet://bbs.ym.edu.tw) | PCman主要作者畢業學校 |
-| :x: | 元智大學 風之塔 | telnet://bbs.yzu.edu.tw | 2017/03/25測試：連線無回應 |
-| :x: | 雲林科技大學 藍天使 | telnet://bbs.yuntech.edu.tw | 2017/1/5測試：down |
+| :white_check_mark: | 陽明 神農坡 | [telnet://bbs.ym.edu.tw](telnet://bbs.ym.edu.tw) | | | PCman主要作者畢業學校 |
+| :x: | 元智大學 風之塔 | telnet://bbs.yzu.edu.tw | | | 2017/03/25測試：連線無回應 |
+| :x: | 雲林科技大學 藍天使 | telnet://bbs.yuntech.edu.tw | | | 2017/1/5測試：down |
 
 ## 高中相關站台
 
@@ -79,25 +79,25 @@ stable version: https://www.clam.ml/bbslist
 | :white_check_mark: | 建中之夏 烏魯木齊 | [telnet://bbs.ck.tp.edu.tw](telnet://bbs.ck.tp.edu.tw)|
 | :white_check_mark: | 中山女中 楓資羽翼 <br> (原「楓之羽翼」) | [telnet://203.68.236.13](telnet://203.68.236.13) <br> [telnet://csisc.csghs.tp.edu.tw](telnet://csisc.csghs.tp.edu.tw)
 | :white_check_mark: | 成功高中 沉澱日記 | [telnet://203.71.24.161](telnet://203.71.24.161) <br> [telnet://bbs.ckcsc.info](telnet://bbs.ckcsc.info) |
-| :white_check_mark: | 台中一中 龍夢紀元 | [telnet://bbs.tcfsh.tc.edu.tw](telnet://bbs.tcfsh.tc.edu.tw) <br> [telnet://eod.tw](telnet://eod.tw) <br> [wss://eod.tw/bbs](wss://eod.tw/bbs) | 可以相容於 PTT 的 Websocket 模式連線 <br> 程式碼為極光鯨藍之穩定版本分支
-| :white_check_mark: | 台中一中電研社 極光鯨藍 | [telnet://tcirc.org](telnet://tcirc.org/) <br> [wss://tcirc.org/bbs](wss://tcirc.org/bbs) | 可以相容於 PTT 的 Websocket 模式連線 <br> GitHub: https://github.com/MapleCirc/Auroral
+| :white_check_mark: | 台中一中 龍夢紀元 | [telnet://bbs.tcfsh.tc.edu.tw](telnet://bbs.tcfsh.tc.edu.tw) <br> [telnet://eod.tw](telnet://eod.tw) <br> [wss://eod.tw/bbs](wss://eod.tw/bbs) | | | 可以相容於 PTT 的 Websocket 模式連線 <br> 程式碼為極光鯨藍之穩定版本分支
+| :white_check_mark: | 台中一中電研社 極光鯨藍 | [telnet://tcirc.org](telnet://tcirc.org/) <br> [wss://tcirc.org/bbs](wss://tcirc.org/bbs) | | | 可以相容於 PTT 的 Websocket 模式連線 <br> GitHub: https://github.com/MapleCirc/Auroral
 | :white_check_mark: | 台南一中 與南共舞 | [telnet://bbs.tnfsh.tn.edu.tw](telnet://bbs.tnfsh.tn.edu.tw) <br> [telnet://wolf.tfcis.org](telnet://wolf.tfcis.org) |
 | :white_check_mark: | 台南一中資訊社  索尼小站 | [telnet://sony.tfcis.org](telnet://sony.tfcis.org) |
-| :x: | 台南一中 動力核心 | telnet://cpu.tfcis.org | 2017/8/20後: down |
+| :x: | 台南一中 動力核心 | telnet://cpu.tfcis.org | | | 2017/8/20後: down |
 
 ## 不在學術網路的站台
 
 | 可連線？ | 站名 | 位址 | 備註 |
 | - | - | - | - |
-| :white_check_mark: | 巴哈姆特BBS | [telnet://bbs.gamer.com.tw](telnet://bbs.gamer.com.tw) <br> [telnet://bahamut.org](telnet://bahamut.org) | guest無法登入, 需先從 Web 註冊 |
-| :white_check_mark: | 花魁異色館 | [telnet://libido.cx](telnet://libido.cx) | guest無法登入 |
-| :white_check_mark: | 亞特蘭提斯 | [telnet://125.227.52.214](telnet://125.227.52.214) | 註冊通過者, 可自己開個板, 免等審核
+| :white_check_mark: | 巴哈姆特BBS | [telnet://bbs.gamer.com.tw](telnet://bbs.gamer.com.tw) <br> [telnet://bahamut.org](telnet://bahamut.org) | | | guest無法登入, 需先從 Web 註冊 |
+| :white_check_mark: | 花魁異色館 | [telnet://libido.cx](telnet://libido.cx) | | | guest無法登入 |
+| :white_check_mark: | 亞特蘭提斯 | [telnet://125.227.52.214](telnet://125.227.52.214) | | | 註冊通過者, 可自己開個板, 免等審核
 | :white_check_mark: | 月下夜想 | [telnet://220.130.248.130](telnet://220.130.248.130) |
 | :white_check_mark: | 反地球聯邦組織 | [telnet://122.116.74.57](telnet://122.116.74.57) |
 | :x: | 台灣天主教BBS站 厄瑪奴耳 | telnet://1.34.185.155 
 | :white_check_mark: | 動漫遊戲廣播站 | [telnet://bbs.animeyo.com](telnet://bbs.animeyo.com) |
 | :white_check_mark: | 南友小站 |[telnet://tainan.jal.tw](telnet://tainan.jal.tw)<br>[telnet://192.192.120.31](telnet://192.192.120.31) |
-| :white_check_mark: | 書齋軒 | [telnet://211.21.191.123](telnet://211.21.191.123) | 提供個人及團體板 |
+| :white_check_mark: | 書齋軒 | [telnet://211.21.191.123](telnet://211.21.191.123) | | | 提供個人及團體板 |
 | :white_check_mark: | 華年小集 | [telnet://138.197.204.42](telnet://138.197.204.42) |
 | :white_check_mark: | 網際新世界 | [telnet://209.141.35.127](telnet://209.141.35.127) |
 | :white_check_mark: | 543 音樂站 | [telnet://music543.com](telnet://music543.com) | |
@@ -111,15 +111,15 @@ stable version: https://www.clam.ml/bbslist
 | - | - | - | - |
 | :x: | 中科院 曙光站(智慧電腦中心) | telnet://bbs.ncic.ac.cn |
 | :white_check_mark: | 北京大學 | [telnet://bbs.pku.edu.cn](telnet://bbs.pku.edu.cn) |
-| :white_check_mark: | 未名空間 | [telnet://mitbbs.com](telnet://mitbbs.com) | 相關衍生之商業BBS站台 |
+| :white_check_mark: | 未名空間 | [telnet://mitbbs.com](telnet://mitbbs.com) | | | 相關衍生之商業BBS站台 |
 | :white_check_mark: | 北京大學 一塌糊塗 海外紀念站 | [telnet://bbs.ytht.net](telnet://bbs.ytht.net) |
-| :white_check_mark: | 北京大學 桃花潭 | [telnet://thtpku.3322.org](telnet://thtpku.3322.org) | 無法申請新帳號 + guest 瀏覽 |
+| :white_check_mark: | 北京大學 桃花潭 | [telnet://thtpku.3322.org](telnet://thtpku.3322.org) | | | 無法申請新帳號 + guest 瀏覽 |
 | :x: |清華大學  | telnet://smth.org | [無法連線](https://www.ptt.cc/bbs/SMTH/M.1415081920.A.2B0.html) |
 | :white_check_mark: | 清華大學 KissU | [telnet://bbs.thu.cn](telnet://bbs.thu.cn) |
-| :white_check_mark: | 水木社區 |    [telnet://newsmth.org](telnet://newsmth.org)     | 相關衍生之商業BBS站台 |
-| :x: | 南京大學 小百合 |     telnet://bbs.nju.edu.cn <br> telnet://lilybbs.net | 教育網 <br> 公眾網 |
+| :white_check_mark: | 水木社區 |    [telnet://newsmth.org](telnet://newsmth.org)     | | | 相關衍生之商業BBS站台 |
+| :x: | 南京大學 小百合 |     telnet://bbs.nju.edu.cn <br> telnet://lilybbs.net | | | 教育網 <br> 公眾網 |
 | :x: | 哈爾濱工業大學 紫丁香站 |   telnet://bbs.hit.edu.cn | 無法連線,可能是限制校外ip連入或關站 |
-| :white_check_mark: | 紫丁香社區 | [telnet://lilacbbs.com](telnet://lilacbbs.com)      | 相關衍生之商業BBS站台 |
+| :white_check_mark: | 紫丁香社區 | [telnet://lilacbbs.com](telnet://lilacbbs.com)      | | | 相關衍生之商業BBS站台 |
 | :x: | 上海交通大學 | [telnet://bbs.sjtu.edu.cn](telnet://bbs.sjtu.edu.cn) |
 | :white_check_mark: | 廣西師範大學 煙雨漓江 | [telnet://bbs.gxnu.cn](telnet://bbs.gxnu.cn) |
 | :white_check_mark: | 四川大學 藍色星空站 | [telnet://virus.lsxk.org](telnet://virus.lsxk.org) |
