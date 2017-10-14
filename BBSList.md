@@ -26,7 +26,7 @@ stable version: https://www.clam.ml/bbslist
 |  :white_check_mark: | 批踢踢兔  | [telnet://ptt2.cc](telnet://ptt2.cc) | :white_check_mark: | | guest無法登入 |
 |  :white_check_mark: | 批踢踢參 | [telnet://ptt3.cc](telnet://ptt3.cc) | :white_check_mark: | | |
 |  :white_check_mark: | 台大未來最舊 | [telnet://ofo.tw](telnet://ofo.tw) | :white_check_mark: | | 不開放guest |
-|  :white_check_mark: | 台大  不良牛 | [telnet://bbs.badcow.com.tw](telnet://bbs.badcow.com.tw) | | Sun Of Beach| 因仍有 DNS 反查, 部份BBS瀏覽器不支援 |
+|  :white_check_mark: | 台大  不良牛 | [telnet://bbs.badcow.com.tw](telnet://bbs.badcow.com.tw) | | Sun Of Beach | 因仍有 DNS 反查, 部份BBS瀏覽器不支援 |
 |  :white_check_mark: | 台大物理 冷月流蘇 | [telnet://bbs.phys.ntu.edu.tw](telnet://bbs.phys.ntu.edu.tw) |
 |  :white_check_mark: | 台大資管 鳴蟬小站（墮落天堂） | [telnet://bbs.im.ntu.edu.tw](telnet://bbs.im.ntu.edu.tw) |
 |  :x: | 台北醫學大學 杏林綠意 | telnet://bbs.tmu.edu.tw | | | 另外有很多班板在未來最舊小站 |
