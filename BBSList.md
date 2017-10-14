@@ -114,7 +114,7 @@ stable version: https://www.clam.ml/bbslist
 | :white_check_mark: | 未名空間 | [telnet://mitbbs.com](telnet://mitbbs.com) | | | 相關衍生之商業BBS站台 |
 | :white_check_mark: | 北京大學 一塌糊塗 海外紀念站 | [telnet://bbs.ytht.net](telnet://bbs.ytht.net) |
 | :white_check_mark: | 北京大學 桃花潭 | [telnet://thtpku.3322.org](telnet://thtpku.3322.org) | | | 無法申請新帳號 + guest 瀏覽 |
-| :x: |清華大學  | telnet://smth.org | [無法連線](https://www.ptt.cc/bbs/SMTH/M.1415081920.A.2B0.html) |
+| :x: | 清華大學  | telnet://smth.org | | | [無法連線](https://www.ptt.cc/bbs/SMTH/M.1415081920.A.2B0.html) |
 | :white_check_mark: | 清華大學 KissU | [telnet://bbs.thu.cn](telnet://bbs.thu.cn) |
 | :white_check_mark: | 水木社區 |    [telnet://newsmth.org](telnet://newsmth.org)     | | | 相關衍生之商業BBS站台 |
 | :x: | 南京大學 小百合 |     telnet://bbs.nju.edu.cn <br> telnet://lilybbs.net | | | 教育網 <br> 公眾網 |
