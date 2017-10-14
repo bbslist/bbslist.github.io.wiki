@@ -111,7 +111,7 @@ stable version: https://www.clam.ml/bbslist
 | - | - | - | - | - | - |
 | :x: | 中科院 曙光站(智慧電腦中心) | telnet://bbs.ncic.ac.cn |
 | :white_check_mark: | 北京大學 | [telnet://bbs.pku.edu.cn](telnet://bbs.pku.edu.cn) |
-| :white_check_mark: | 未名空間 | [telnet://mitbbs.com](telnet://mitbbs.com) | | | 相關衍生之商業BBS站台 |
+| :white_check_mark: | 未名空間 | [telnet://mitbbs.com](telnet://mitbbs.com) | [:white_check_mark:](#加密連線站台資料列表) | | 相關衍生之商業BBS站台 |
 | :white_check_mark: | 北京大學 一塌糊塗 海外紀念站 | [telnet://bbs.ytht.net](telnet://bbs.ytht.net) |
 | :white_check_mark: | 北京大學 桃花潭 | [telnet://thtpku.3322.org](telnet://thtpku.3322.org) | | | 無法申請新帳號 + guest 瀏覽 |
 | :x: | 清華大學  | telnet://smth.org | | | [無法連線](https://www.ptt.cc/bbs/SMTH/M.1415081920.A.2B0.html) |
@@ -161,6 +161,9 @@ stable version: https://www.clam.ml/bbslist
 
 * 台中一中資訊社 極光鯨藍
   * ssh bbs@tcirc.org
+
+* 未名空間
+  * ssh mitbbs.com (與 telnet BBS 帳密同步)
 
 ## Websocket 連線
 
