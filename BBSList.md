@@ -14,15 +14,15 @@ stable version: https://www.clam.ml/bbslist
 
 | 可連線？ | 站名 | 位址 | 加密連線? | BBS 版本 | 備註 |
 | - | - | - | - | - | - |
-|  :white_check_mark: | 銘傳大學築夢別境 | [telnet://bbs.mcu.edu.tw](telnet://bbs.mcu.edu.tw) |
-|  :white_check_mark: | 東華 東方小城 | [telnet://bbs.ndhu.edu.tw](telnet://bbs.ndhu.edu.tw) |
-|  :white_check_mark: | 東吳機研站 | [telnet://scumotor.com.tw](telnet://scumotor.com.tw) 
+|  :white_check_mark: | 銘傳大學築夢別境 | [telnet://bbs.mcu.edu.tw](telnet://bbs.mcu.edu.tw) | | Maple3.02 | |
+|  :white_check_mark: | 東華 東方小城 | [telnet://bbs.ndhu.edu.tw](telnet://bbs.ndhu.edu.tw) | | Maple3.10-itoc | |
+|  :white_check_mark: | 東吳機研站 | [telnet://scumotor.com.tw](telnet://scumotor.com.tw) | | Maple3.10-itoc | |
 |  :white_check_mark: | 東海大學 資訊傳奇 | [telnet://bbs.csie.thu.edu.tw](telnet://bbs.csie.thu.edu.tw) |
 |  :white_check_mark: | 東海數學 陽光草坪 | [telnet://122.117.69.100](telnet://122.117.69.100) |
 |  :white_check_mark: | 淡江資管 渡船頭之戀 | [telnet://bbs.im.tku.edu.tw](telnet://bbs.im.tku.edu.tw) |
 |  :white_check_mark: | 淡江蛋捲新系統測試站 | [telnet://loyal.ee.tku.edu.tw](telnet://loyal.ee.tku.edu.tw) |
 |  :white_check_mark: | 淡江資管 星星之戀 | [telnet://starlove.im.tku.edu.tw](telnet://starlove.im.tku.edu.tw) |
-|  :white_check_mark: | 台大批踢踢   |   [telnet://ptt.cc](telnet://ptt.cc) <br>  [ip](telnet://140.112.172.11) / [ip~1~](telnet://140.112.172.1) / [ip~2~](telnet://140.112.172.2) / [ip~3~](telnet://140.112.172.3) /  [ip~4~](telnet://140.112.172.4) / [ip~5~](telnet://140.112.172.5)  | [:white_check_mark:](#加密連線站台資料列表) | PttBBS | guest無法登入 | 
+|  :white_check_mark: | 台大批踢踢   |   [telnet://ptt.cc](telnet://ptt.cc) <br>  [ip](telnet://140.112.172.11) / [ip~1~](telnet://140.112.172.1) / [ip~2~](telnet://140.112.172.2) / [ip~3~](telnet://140.112.172.3) /  [ip~4~](telnet://140.112.172.4) / [ip~5~](telnet://140.112.172.5)  | [:white_check_mark:](#加密連線站台資料列表) | Current Ptt | guest無法登入 | 
 |  :white_check_mark: | 批踢踢兔  | [telnet://ptt2.cc](telnet://ptt2.cc) | [:white_check_mark:](#加密連線站台資料列表) | | guest無法登入 |
 |  :white_check_mark: | 批踢踢參 | [telnet://ptt3.cc](telnet://ptt3.cc) | [:white_check_mark:](#加密連線站台資料列表) | | |
 |  :white_check_mark: | 台大未來最舊 | [telnet://ofo.tw](telnet://ofo.tw) | [:white_check_mark:](#加密連線站台資料列表) | Sun Of Beach | 不開放guest |
@@ -34,13 +34,13 @@ stable version: https://www.clam.ml/bbslist
 |  :x: | 臺北市立大學 七號出口 |   [telnet://bbs.utaipei.edu.tw](telnet://bbs.utaipei.edu.tw) | | PttBBS 1.02 | |
 | :x: | 台中教育大學 柳岸咖啡館~~ | telnet://bbs.ntcu.edu.tw | | | **2017/1/5測試：down** |
 | :white_check_mark: | 高雄大學 原野星辰 | [telnet://bbs.nuk.edu.tw](telnet://bbs.nuk.edu.tw) |
-| :x: | 海洋大學 | telnet://bbs.ntou.edu.tw |
+| :x: | 海洋大學 | telnet://bbs.ntou.edu.tw | | Maple3.10-itoc | |
 | :x: | 海洋電機 忘晴海 | telnet://bbs.ee.ntou.edu.tw |
 | :x: | 交通大學 次世代 | telnet://bs2.to | | | [已關站](https://www.ptt.cc/bbs/NCTU_TALK/M.1461738017.A.8BA.html) | | Maple3.10-itoc | 已宣布關站 |
 | :white_check_mark: | 次世代．佚 | [telnet://bs2.io ](telnet://bs2.io) | | Maple3.10-itoc | [另外發起](https://www.ptt.cc/bbs/NCTU_TALK/M.1469423697.A.2AE.html)之相關延續站台 |
 | :x:  | 交大淒美燈塔  |  telnet://43.224.33.158 |
 | :white_check_mark:  | 交大機械工程  |  [telnet://bbs.me.nctu.edu.tw](telnet://bbs.me.nctu.edu.tw) |
-| :white_check_mark:  | 暨大電機 漂浮電子 | [telnet://bbs.ee.ncnu.edu.tw](telnet://bbs.ee.ncnu.edu.tw)
+| :white_check_mark:  | 暨大電機 漂浮電子 | [telnet://bbs.ee.ncnu.edu.tw](telnet://bbs.ee.ncnu.edu.tw)| | Maple3.10-itoc | |
 | :x: | 靜宜水世界  | telnet://bbs.cs.pu.edu.tw | | | 2017/1/5測試：down
 | :white_check_mark: | 暨大 水沙連 | [telnet://bbs.ncnu.edu.tw](telnet://bbs.ncnu.edu.tw) |
 | :white_check_mark: | 清大 楓橋驛站 | [telnet://bbs.cs.nthu.edu.tw](telnet://bbs.cs.nthu.edu.tw) <br> [telnet://imaple.tw](telnet://imaple.tw) <br> [telnet://140.114.87.5](telnet://140.114.87.5) | | Maple3.10-itoc | (2007年系統轉型成 Maple3.10-itoc)
@@ -98,10 +98,10 @@ stable version: https://www.clam.ml/bbslist
 | :white_check_mark: | 動漫遊戲廣播站 | [telnet://bbs.animeyo.com](telnet://bbs.animeyo.com) |
 | :white_check_mark: | 南友小站 |[telnet://tainan.jal.tw](telnet://tainan.jal.tw)<br>[telnet://192.192.120.31](telnet://192.192.120.31) |
 | :white_check_mark: | 書齋軒 | [telnet://211.21.191.123](telnet://211.21.191.123) | | | 提供個人及團體板 |
-| :white_check_mark: | 華年小集 | [telnet://138.197.204.42](telnet://138.197.204.42) |
-| :white_check_mark: | 網際新世界 | [telnet://209.141.35.127](telnet://209.141.35.127) |
-| :white_check_mark: | 543 音樂站 | [telnet://music543.com](telnet://music543.com) | |
-| :white_check_mark: | 幸運草之戀 | [telnet://segaa.net](telnet://segaa.net)| |
+| :white_check_mark: | 華年小集 | [telnet://138.197.204.42](telnet://138.197.204.42) | | PttBBS 1.02 | |
+| :white_check_mark: | 網際新世界 | [telnet://209.141.35.127](telnet://209.141.35.127) | | Sun of Beach | |
+| :white_check_mark: | 543 音樂站 | [telnet://music543.com](telnet://music543.com) | | PttBBS 1.02 | |
+| :white_check_mark: | 幸運草之戀 | [telnet://segaa.net](telnet://segaa.net)| | WindTopBBS | |
 
 * 註： **twbbs.org** 網域即將[終止服務](http://twbbs.org/?q=about)，故暫不附上相關網域資訊
 
