@@ -22,10 +22,10 @@ stable version: https://www.clam.ml/bbslist
 |  :white_check_mark: | 淡江資管 渡船頭之戀 | [telnet://bbs.im.tku.edu.tw](telnet://bbs.im.tku.edu.tw) |
 |  :white_check_mark: | 淡江蛋捲新系統測試站 | [telnet://loyal.ee.tku.edu.tw](telnet://loyal.ee.tku.edu.tw) |
 |  :white_check_mark: | 淡江資管 星星之戀 | [telnet://starlove.im.tku.edu.tw](telnet://starlove.im.tku.edu.tw) |
-|  :white_check_mark: | 台大批踢踢   |   [telnet://ptt.cc](telnet://ptt.cc) <br>  [ip](telnet://140.112.172.11) / [ip~1~](telnet://140.112.172.1) / [ip~2~](telnet://140.112.172.2) / [ip~3~](telnet://140.112.172.3) /  [ip~4~](telnet://140.112.172.4) / [ip~5~](telnet://140.112.172.5)  | yes | PttBBS |guest無法登入 | 
-|  :white_check_mark: | 批踢踢兔  | [telnet://ptt2.cc](telnet://ptt2.cc) | | |guest無法登入 |
+|  :white_check_mark: | 台大批踢踢   |   [telnet://ptt.cc](telnet://ptt.cc) <br>  [ip](telnet://140.112.172.11) / [ip~1~](telnet://140.112.172.1) / [ip~2~](telnet://140.112.172.2) / [ip~3~](telnet://140.112.172.3) /  [ip~4~](telnet://140.112.172.4) / [ip~5~](telnet://140.112.172.5)  | :white_check_mark: | PttBBS |guest無法登入 | 
+|  :white_check_mark: | 批踢踢兔  | [telnet://ptt2.cc](telnet://ptt2.cc) | :white_check_mark: | |guest無法登入 |
 |  :white_check_mark: | 批踢踢參 | [telnet://ptt3.cc](telnet://ptt3.cc) |
-|  :white_check_mark: | 台大未來最舊 | [telnet://ofo.tw](telnet://ofo.tw) | | | 不開放guest |
+|  :white_check_mark: | 台大未來最舊 | [telnet://ofo.tw](telnet://ofo.tw) | :white_check_mark: | | 不開放guest |
 |  :white_check_mark: | 台大  不良牛 | [telnet://bbs.badcow.com.tw](telnet://bbs.badcow.com.tw) | | | 因仍有 DNS 反查, 部份BBS瀏覽器不支援 |
 |  :white_check_mark: | 台大物理 冷月流蘇 | [telnet://bbs.phys.ntu.edu.tw](telnet://bbs.phys.ntu.edu.tw) |
 |  :white_check_mark: | 台大資管 鳴蟬小站（墮落天堂） | [telnet://bbs.im.ntu.edu.tw](telnet://bbs.im.ntu.edu.tw) |
@@ -80,8 +80,8 @@ stable version: https://www.clam.ml/bbslist
 | :white_check_mark: | 中山女中 楓資羽翼 <br> (原「楓之羽翼」) | [telnet://203.68.236.13](telnet://203.68.236.13) <br> [telnet://csisc.csghs.tp.edu.tw](telnet://csisc.csghs.tp.edu.tw)
 | :white_check_mark: | 成功高中 沉澱日記 | [telnet://203.71.24.161](telnet://203.71.24.161) <br> [telnet://bbs.ckcsc.info](telnet://bbs.ckcsc.info) |
 | :white_check_mark: | 台中一中 龍夢紀元 | [telnet://bbs.tcfsh.tc.edu.tw](telnet://bbs.tcfsh.tc.edu.tw) <br> [telnet://eod.tw](telnet://eod.tw) <br> [wss://eod.tw/bbs](wss://eod.tw/bbs) | | | 可以相容於 PTT 的 Websocket 模式連線 <br> 程式碼為極光鯨藍之穩定版本分支
-| :white_check_mark: | 台中一中電研社 極光鯨藍 | [telnet://tcirc.org](telnet://tcirc.org/) <br> [wss://tcirc.org/bbs](wss://tcirc.org/bbs) | | | 可以相容於 PTT 的 Websocket 模式連線 <br> GitHub: https://github.com/MapleCirc/Auroral
-| :white_check_mark: | 台南一中 與南共舞 | [telnet://bbs.tnfsh.tn.edu.tw](telnet://bbs.tnfsh.tn.edu.tw) <br> [telnet://wolf.tfcis.org](telnet://wolf.tfcis.org) |
+| :white_check_mark: | 台中一中電研社 極光鯨藍 | [telnet://tcirc.org](telnet://tcirc.org/) <br> [wss://tcirc.org/bbs](wss://tcirc.org/bbs) | :white_check_mark: | Maple3.10-itoc| 可以相容於 PTT 的 Websocket 模式連線 <br> GitHub: https://github.com/MapleCirc/Auroral
+| :white_check_mark: | 台南一中 與南共舞 | [telnet://bbs.tnfsh.tn.edu.tw](telnet://bbs.tnfsh.tn.edu.tw) <br> [telnet://wolf.tfcis.org](telnet://wolf.tfcis.org) | | Maple3.10-itoc | |
 | :white_check_mark: | 台南一中資訊社  索尼小站 | [telnet://sony.tfcis.org](telnet://sony.tfcis.org) |
 | :x: | 台南一中 動力核心 | telnet://cpu.tfcis.org | | | 2017/8/20後: down |
 
