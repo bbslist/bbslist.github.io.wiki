@@ -1,4 +1,4 @@
-# 已知現存 BBS 站台
+# 已知現存 BBS 站台 (Markdown Test)
 
 stable version: https://www.clam.ml/bbslist
 
@@ -32,7 +32,7 @@ stable version: https://www.clam.ml/bbslist
 |  :x: | 台北醫學大學 杏林綠意 | telnet://bbs.tmu.edu.tw | | | 另外有很多班板在未來最舊小站 |
 |  :white_check_mark: | 臺北大學北極星II |   [telnet://bbs.ntpu.edu.tw](telnet://bbs.ntpu.edu.tw) |
 |  :x: | 臺北市立大學 七號出口 |   [telnet://bbs.utaipei.edu.tw](telnet://bbs.utaipei.edu.tw) |
-| :x: | 台中教育大學 柳岸咖啡館~~ | telnet://bbs.ntcu.edu.tw | **2017/1/5測試：down** |
+| :x: | 台中教育大學 柳岸咖啡館~~ | telnet://bbs.ntcu.edu.tw | | | **2017/1/5測試：down** |
 | :white_check_mark: | 高雄大學 原野星辰 | [telnet://bbs.nuk.edu.tw](telnet://bbs.nuk.edu.tw) |
 | :x: | 海洋大學 | telnet://bbs.ntou.edu.tw |
 | :x: | 海洋電機 忘晴海 | telnet://bbs.ee.ntou.edu.tw |
@@ -41,7 +41,7 @@ stable version: https://www.clam.ml/bbslist
 | :x:  | 交大淒美燈塔  |  telnet://43.224.33.158 |
 | :white_check_mark:  | 交大機械工程  |  [telnet://bbs.me.nctu.edu.tw](telnet://bbs.me.nctu.edu.tw) |
 | :white_check_mark:  | 暨大電機 漂浮電子 | [telnet://bbs.ee.ncnu.edu.tw](telnet://bbs.ee.ncnu.edu.tw)
-| :x: | 靜宜水世界  | telnet://bbs.cs.pu.edu.tw | 2017/1/5測試：down
+| :x: | 靜宜水世界  | telnet://bbs.cs.pu.edu.tw | | | 2017/1/5測試：down
 | :white_check_mark: | 暨大 水沙連 | [telnet://bbs.ncnu.edu.tw](telnet://bbs.ncnu.edu.tw) |
 | :white_check_mark: | 清大 楓橋驛站 | [telnet://bbs.cs.nthu.edu.tw](telnet://bbs.cs.nthu.edu.tw) <br> [telnet://imaple.tw](telnet://imaple.tw) <br> [telnet://140.114.87.5](telnet://140.114.87.5) |
 | :white_check_mark: | 清華資工呼拉貝爾 | [telnet://114.32.9.125](telnet://114.32.9.125) |
