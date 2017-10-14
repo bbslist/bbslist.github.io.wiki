@@ -4,6 +4,7 @@ stable version: https://www.clam.ml/bbslist
 
 ## 待補充欄位
 
+* [SH](#高中相關站台)
 * BBS 站台程式版本 (追溯至最近開源版本)
 * 支援加密連線資訊 / Web 版本
 * Web 版本 BBS 討論區與論壇的界定? 還是以 telnet 為主?
