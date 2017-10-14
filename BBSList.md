@@ -4,7 +4,6 @@ stable version: https://www.clam.ml/bbslist
 
 ## 待補充欄位
 
-* [SH](#高中相關站台)
 * BBS 站台程式版本 (追溯至最近開源版本)
 * 支援加密連線資訊 / Web 版本
 * Web 版本 BBS 討論區與論壇的界定? 還是以 telnet 為主?
@@ -142,3 +141,26 @@ stable version: https://www.clam.ml/bbslist
 | :white_check_mark: | 美國 天天壇 | [telnet://tttan.com](telnet://tttan.com) |
 | :white_check_mark: | 美國 San Diego Home | [telnet://bbs.huaxiaspace.net](telnet://bbs.huaxiaspace.net) <br> [telnet://sd-bbs.net](telnet://sd-bbs.net) |
 
+# 加密連線站台資料列表
+
+## SSH 連線
+
+* 批踢踢實業坊：
+  * ssh bbs@ptt.cc
+  * ssh bbsu@ptt.cc (預設支援 UTF-8)
+
+* 批踢踢兔
+  * ssh bbs@ptt2.cc
+  * ssh bbsu@ptt2.cc (預設支援 UTF-8)
+
+* 批踢踢參
+  * ssh bbs@ptt3.cc (密碼: bbs , 只支援 Big-5)
+
+## Websocket 連線
+
+* 批踢踢實業坊：
+  * wss://ws.ptt.cc/bbs (從改版過的 PttChrome [免安裝體驗](https://goo.gl/ojPZIc) )
+
+* 台中一中 龍夢紀元
+  * wss://eod.tw/bbs (從改版過的 PttChrome [免安裝體驗](https://goo.gl/LjipQc) )
+  * wss://bbs.tcfsh.tc.edu.tw/bbs
