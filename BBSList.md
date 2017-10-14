@@ -118,7 +118,7 @@ stable version: https://www.clam.ml/bbslist
 | :white_check_mark: | 清華大學 KissU | [telnet://bbs.thu.cn](telnet://bbs.thu.cn) |
 | :white_check_mark: | 水木社區 |    [telnet://newsmth.org](telnet://newsmth.org)     | | | 相關衍生之商業BBS站台 |
 | :x: | 南京大學 小百合 |     telnet://bbs.nju.edu.cn <br> telnet://lilybbs.net | | | 教育網 <br> 公眾網 |
-| :x: | 哈爾濱工業大學 紫丁香站 |   telnet://bbs.hit.edu.cn | 無法連線,可能是限制校外ip連入或關站 |
+| :x: | 哈爾濱工業大學 紫丁香站 |   telnet://bbs.hit.edu.cn | | | 無法連線,可能是限制校外ip連入或關站 |
 | :white_check_mark: | 紫丁香社區 | [telnet://lilacbbs.com](telnet://lilacbbs.com)      | | | 相關衍生之商業BBS站台 |
 | :x: | 上海交通大學 | [telnet://bbs.sjtu.edu.cn](telnet://bbs.sjtu.edu.cn) |
 | :white_check_mark: | 廣西師範大學 煙雨漓江 | [telnet://bbs.gxnu.cn](telnet://bbs.gxnu.cn) |
