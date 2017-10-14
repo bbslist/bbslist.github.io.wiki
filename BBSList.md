@@ -74,8 +74,8 @@ stable version: https://www.clam.ml/bbslist
 
 ## 高中相關站台
 
-| 可連線？ | 站名 | 位址 | 備註 |
-| - | - | - | - |
+| 可連線？ | 站名 | 位址 | 加密連線? | BBS 版本 | 備註 |
+| - | - | - | - | - | - |
 | :white_check_mark: | 建中之夏 烏魯木齊 | [telnet://bbs.ck.tp.edu.tw](telnet://bbs.ck.tp.edu.tw)|
 | :white_check_mark: | 中山女中 楓資羽翼 <br> (原「楓之羽翼」) | [telnet://203.68.236.13](telnet://203.68.236.13) <br> [telnet://csisc.csghs.tp.edu.tw](telnet://csisc.csghs.tp.edu.tw)
 | :white_check_mark: | 成功高中 沉澱日記 | [telnet://203.71.24.161](telnet://203.71.24.161) <br> [telnet://bbs.ckcsc.info](telnet://bbs.ckcsc.info) |
@@ -87,8 +87,8 @@ stable version: https://www.clam.ml/bbslist
 
 ## 不在學術網路的站台
 
-| 可連線？ | 站名 | 位址 | 備註 |
-| - | - | - | - |
+| 可連線？ | 站名 | 位址 | 加密連線? | BBS 版本 | 備註 |
+| - | - | - | - | - | - |
 | :white_check_mark: | 巴哈姆特BBS | [telnet://bbs.gamer.com.tw](telnet://bbs.gamer.com.tw) <br> [telnet://bahamut.org](telnet://bahamut.org) | | | guest無法登入, 需先從 Web 註冊 |
 | :white_check_mark: | 花魁異色館 | [telnet://libido.cx](telnet://libido.cx) | | | guest無法登入 |
 | :white_check_mark: | 亞特蘭提斯 | [telnet://125.227.52.214](telnet://125.227.52.214) | | | 註冊通過者, 可自己開個板, 免等審核
@@ -107,8 +107,8 @@ stable version: https://www.clam.ml/bbslist
 
 ## 中國大陸站台
 
-| 可連線？ | 站名 | 位址 | 備註 |
-| - | - | - | - |
+| 可連線？ | 站名 | 位址 | 加密連線? | BBS 版本 | 備註 |
+| - | - | - | - | - | - |
 | :x: | 中科院 曙光站(智慧電腦中心) | telnet://bbs.ncic.ac.cn |
 | :white_check_mark: | 北京大學 | [telnet://bbs.pku.edu.cn](telnet://bbs.pku.edu.cn) |
 | :white_check_mark: | 未名空間 | [telnet://mitbbs.com](telnet://mitbbs.com) | | | 相關衍生之商業BBS站台 |
@@ -136,8 +136,8 @@ stable version: https://www.clam.ml/bbslist
 * 南京大學 小百合 20050322分站 telnet://bbs.nju.edu.cn
 
 ## 其他海外華文 BBS 站台
-| 可連線？ | 站名 | 位址 | 備註 |
-| - | - | - | - |
+| 可連線？ | 站名 | 位址 | 加密連線? | BBS 版本 | 備註 |
+| - | - | - | - | - | - |
 | :white_check_mark: | 美國 天天壇 | [telnet://tttan.com](telnet://tttan.com) |
 | :white_check_mark: | 美國 San Diego Home | [telnet://bbs.huaxiaspace.net](telnet://bbs.huaxiaspace.net) <br> [telnet://sd-bbs.net](telnet://sd-bbs.net) |
 
