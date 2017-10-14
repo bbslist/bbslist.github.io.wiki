@@ -24,7 +24,7 @@ stable version: https://www.clam.ml/bbslist
 |  :white_check_mark: | 淡江資管 星星之戀 | [telnet://starlove.im.tku.edu.tw](telnet://starlove.im.tku.edu.tw) |
 |  :white_check_mark: | 台大批踢踢   |   [telnet://ptt.cc](telnet://ptt.cc) <br>  [ip](telnet://140.112.172.11) / [ip~1~](telnet://140.112.172.1) / [ip~2~](telnet://140.112.172.2) / [ip~3~](telnet://140.112.172.3) /  [ip~4~](telnet://140.112.172.4) / [ip~5~](telnet://140.112.172.5)  | :white_check_mark: | PttBBS |guest無法登入 | 
 |  :white_check_mark: | 批踢踢兔  | [telnet://ptt2.cc](telnet://ptt2.cc) | :white_check_mark: | |guest無法登入 |
-|  :white_check_mark: | 批踢踢參 | [telnet://ptt3.cc](telnet://ptt3.cc) |
+|  :white_check_mark: | 批踢踢參 | [telnet://ptt3.cc](telnet://ptt3.cc) | :white_check_mark: | | |
 |  :white_check_mark: | 台大未來最舊 | [telnet://ofo.tw](telnet://ofo.tw) | :white_check_mark: | | 不開放guest |
 |  :white_check_mark: | 台大  不良牛 | [telnet://bbs.badcow.com.tw](telnet://bbs.badcow.com.tw) | | | 因仍有 DNS 反查, 部份BBS瀏覽器不支援 |
 |  :white_check_mark: | 台大物理 冷月流蘇 | [telnet://bbs.phys.ntu.edu.tw](telnet://bbs.phys.ntu.edu.tw) |
